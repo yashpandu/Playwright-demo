@@ -1,0 +1,15 @@
+{
+  "name": "snipeit-playwright-js",
+  "version": "1.0.0",
+  "description": "Playwright automation for Snipe-IT demo (industry standard)",
+  "main": "snipeit.spec.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.3.0"
+  }
+}
